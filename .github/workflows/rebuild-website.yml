@@ -11,6 +11,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+# Read-only token: this workflow only reads the code.
+permissions:
+  contents: read
+
 concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
