@@ -1,6 +1,6 @@
 # Bylaws of Columbia Gadget Works
 
-*Ballot text v8, 19 October 2026. Proposed for ratification by the members at the annual meeting on Thursday 8 April 2027. Not yet in effect.*
+*Ballot text v9, 10 December 2026. Proposed for ratification by the members at the annual meeting on Thursday 8 April 2027. Not yet in effect.*
 
 These bylaws hold only what Missouri law requires, what protects members, and what should be hard to change. Everything else is policy (`policies/`), which the board can change at any time.
 
@@ -68,11 +68,11 @@ A person is a member while they meet the requirements set by policy for their cl
 
 4.2 **Annual meeting.** Held each April. Members discuss proposed bylaw changes and meet the candidates, and may change the proposed text. The Secretary opens voting during the meeting.
 
-4.3 **Notice.** 14 to 60 days before voting opens, the Secretary emails every voter the questions, the text of any bylaw change, how to run for a seat, and when voting opens and closes, and posts it in the member chat channel.
+4.3 **Notice.** 14 to 60 days before voting opens, the Secretary sends every voter the questions, the text of any bylaw change, how to run for a seat, and when voting opens and closes. Each voter gets it privately in the member chat channel, or by email if they cannot be reached there. The Secretary also posts it in the member chat channel.
 
 4.4 **Who votes.** Full members in good standing who have been members for at least 30 days when voting opens. One vote each; no proxies.
 
-4.5 **Ballot.** Secret ballot by email link, through the member records system, which records who voted and the totals but never how anyone voted. Voting stays open for 8 days. The Secretary runs the vote, or the President if the Secretary can't. The result is posted in the governance repository.
+4.5 **Ballot.** Secret ballot through the member records system, which records who voted and the totals but never how anyone voted. Each voter gets a private ballot in the member chat channel, or a ballot link by email if they cannot be reached there, and votes once. Voting stays open for 8 days. The Secretary runs the vote, or the President if the Secretary can't. The result, totals only, is posted in the governance repository.
 
 4.6 **Quorum and passing.** A vote counts if at least 10% of voters, and no fewer than 5, cast a ballot; abstentions count toward quorum but are not votes cast. A question passes by a majority of votes cast. Bylaw changes, dissolution, a merger, or the sale of substantially all assets need two-thirds. Without quorum, the directors stay in office and the vote is held again within 60 days.
 

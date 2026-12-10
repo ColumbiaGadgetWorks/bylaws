@@ -63,7 +63,7 @@ Each zone is run by a Zone Boss. If I disagree with a zone rule, the Zone Boss d
 
 CGW keeps my name, contact details, signed documents, photo ID, and payment history in its membership records, uses them to run my membership, and does not sell them. Only directors can see my ID photo, and it is deleted 30 days after my membership ends. Whether I hold a hardship waiver is kept confidential.
 
-I agree to receive official CGW notices and ballots by email, including notices of member votes and of missed dues, at the address on my member record, and I will keep that address current.
+I agree to receive official CGW notices and ballots by email, including notices of member votes and of missed dues, at the address on my member record, and I will keep that address current. If I link my Discord account to my member record, I agree to receive member-vote notices and ballots in a private thread on CGW's Discord instead.
 
 12. NO OWNERSHIP
 
